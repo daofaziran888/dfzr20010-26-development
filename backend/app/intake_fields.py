@@ -528,18 +528,38 @@ class ContingencyInput(Intake):
         default=None,
     )
     field_5: str | None = Field(
-        alias='登记编号',
+        alias='关联场次',
         default=None,
     )
     field_6: str | None = Field(
-        alias='负责人',
+        alias='留守岗位',
         default=None,
     )
     field_7: str | None = Field(
-        alias='生效版本',
+        alias='留守时段',
         default=None,
     )
     field_8: str | None = Field(
+        alias='留守人员',
+        default=None,
+    )
+    field_9: str | None = Field(
+        alias='培训要求',
+        default=None,
+    )
+    field_10: str | None = Field(
+        alias='登记编号',
+        default=None,
+    )
+    field_11: str | None = Field(
+        alias='负责人',
+        default=None,
+    )
+    field_12: str | None = Field(
+        alias='生效版本',
+        default=None,
+    )
+    field_13: str | None = Field(
         alias='备注说明',
         default=None,
     )
